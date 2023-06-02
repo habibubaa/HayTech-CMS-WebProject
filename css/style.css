@@ -193,6 +193,19 @@ h6 {
   -webkit-flex-direction: row;
 }
 
+.project-content {
+  display: -webkit-flex;
+  display: -moz-flex;
+  display: -ms-flexbox;
+  display: flex;
+  align-items: start;
+  -webkit-align-items: start;
+  justify-content: start;
+  -webkit-justify-content: start;
+  flex-direction: row;
+  -webkit-flex-direction: row;
+}
+
 .frame-border {
   border: 9px solid rgba(0, 0, 0, 0.3);
   -webkit-border-radius: 5px 5px 5px 5px;
@@ -994,6 +1007,37 @@ li {
   opacity: 0;
 }
 
+/* ADD ONS */
+/* NAVIGATION */
+.eltdf-portfolio-navigation-info {
+  display: block;
+  font-family: Raleway, sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #333;
+}
+
+.eltdf-portfolio-next,
+.eltdf-portfolio-prev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eltdf-ps-nav-mark {
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+[class^="eltdf-ps-nav-grid-mark"]:before,
+[class*=" eltdf-ps-nav-grid-mark"]:before {
+  font-size: 100px;
+}
+
+.eltdf-ps-nav-home-mark {
+  font-size: 30px;
+}
+
 /*======= 15. Responsive ======*/
 
 @media (max-width: 767px) {
@@ -1011,7 +1055,7 @@ li {
   }
 
   .logo {
-    /* margin-top: 5px; */
+    margin-top: 5px;
   }
 
   .navbar-custom .navbar-nav li.active a {
@@ -1037,6 +1081,30 @@ li {
 
   .home-intro .intro-form {
     margin-top: 50px;
+  }
+
+  .eltdf-portfolio-next {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+  }
+
+  .eltdf-portfolio-prev {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+  }
+
+  .eltdf-portfolio-detail-prev {
+    display: flex;
+    justify-content: start;
+    padding-left: 35px;
+  }
+
+  .eltdf-portfolio-detail-next {
+    display: flex;
+    justify-content: end;
+    padding-right: 35px;
   }
 }
 
